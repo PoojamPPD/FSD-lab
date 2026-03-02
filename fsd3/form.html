@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Form Validation</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #f2f2f2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      background: white;
+      padding: 30px;
+      width: 350px;
+      border-radius: 8px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    input {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      margin-bottom: 10px;
+    }
+
+    .error {
+      color: red;
+      font-size: 13px;
+      display: none;
+    }
+
+    .success {
+      color: green;
+      text-align: center;
+      display: none;
+      margin-top: 10px;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      background: blue;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    .error-border {
+      border: 2px solid red;
+    }
+
+    .success-border {
+      border: 2px solid green;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h2>Registration Form</h2>
+
+  <form id="myForm" novalidate>
+
+    <label>Name</label>
+    <input type="text" id="name">
+    <div id="nameError" class="error">Name cannot be empty</div>
+
+    <label>Email</label>
+    <input type="text" id="email">
+    <div id="emailError" class="error">Enter valid email</div>
+
+    <label>Password</label>
+    <input type="password" id="password">
+    <div id="passwordError" class="error">Minimum 6 characters</div>
+
+    <label>Mobile</label>
+    <input type="text" id="mobile" maxlength="10">
+    <div id="mobileError" class="error">Enter 10 digit mobile number</div>
+
+    <button type="submit">Submit</button>
+
+  </form>
+
+  <div id="successMsg" class="success">
+    Form Submitted Successfully!
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
